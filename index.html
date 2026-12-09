@@ -1,26 +1,613 @@
-<!doctype html>
-&lt;html lang="ar" dir="rtl"&gt;
-&lt;head&gt;
-&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
-&lt;meta name="theme-color" content="#071827"&gt;&lt;meta name="description" content="ABDALA LAB — حلول رقمية وتقنيات ذكية للمختبرات الطبية."&gt;
-&lt;title&gt;ABDALA LAB | حلول المختبرات الطبية&lt;/title&gt;
-&lt;style&gt;
-:root{--bg:#071827;--panel:#0d2435;--cyan:#39d5e6;--mint:#9bf0df;--text:#f4fbff;--muted:#a8bdc9;--line:rgba(178,220,232,.15)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(37,175,194,.16),transparent 34%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-header{padding:22px 0;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em;direction:ltr}.mark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--cyan),#7b8cff);color:#061725;font-size:19px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--mint)}
-.hero{padding:82px 0 68px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--mint);font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:5px 13px;background:rgba(57,213,230,.06)}.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}h1{font-size:clamp(38px,6vw,68px);line-height:1.2;margin:22px 0 18px;letter-spacing:-.04em}h1 span{color:var(--cyan)}.lead{font-size:18px;color:var(--muted);max-width:620px;margin:0 0 28px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{padding:11px 21px;border-radius:12px;font-weight:700;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center}.primary{background:linear-gradient(135deg,var(--cyan),var(--mint));color:#06202b;border:0}.secondary{background:rgba(255,255,255,.03)}
-.visual{min-height:330px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(57,213,230,.12),rgba(123,140,255,.05)),var(--panel);padding:25px;position:relative;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.22)}.labtop{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px;direction:ltr}.status{color:var(--mint);background:rgba(155,240,223,.09);padding:4px 10px;border-radius:99px}.chart{height:140px;display:flex;align-items:end;gap:10px;margin:35px 0 22px;padding:18px;border-radius:18px;background:rgba(2,14,24,.35);border:1px solid var(--line)}.bar{flex:1;border-radius:7px 7px 2px 2px;background:linear-gradient(180deg,var(--cyan),rgba(57,213,230,.16))}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric{padding:12px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.025)}.metric b{display:block;font-size:19px;direction:ltr}.metric span{font-size:11px;color:var(--muted)}
-section{padding:58px 0}.section-head{max-width:650px;margin-bottom:27px}.section-head h2{font-size:clamp(27px,4vw,40px);margin:8px 0}.section-head p,.card p,.about p,.contact p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid var(--line);border-radius:18px;padding:23px}.icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(57,213,230,.1);color:var(--cyan);font-size:20px;margin-bottom:14px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;font-size:14px}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:center}.aboutbox{border:1px solid var(--line);background:var(--panel);border-radius:22px;padding:28px}.aboutbox strong{font-size:34px;color:var(--cyan);direction:ltr;display:block}.contact{background:linear-gradient(120deg,rgba(57,213,230,.1),rgba(123,140,255,.07));border:1px solid var(--line);border-radius:24px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.contact h2{margin:0 0 6px}.contact p{margin:0}footer{padding:24px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:800px){.hero,.about{grid-template-columns:1fr}.hero{padding:55px 0 42px;gap:28px}.visual{min-height:300px}.cards{grid-template-columns:1fr}.navlinks{display:none}.contact{align-items:flex-start;flex-direction:column}}
-&lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-&lt;header&gt;&lt;div class="wrap nav"&gt;&lt;a class="brand" href="#"&gt;&lt;span class="mark"&gt;A&lt;/span&gt;&lt;span&gt;ABDALA LAB&lt;small&gt;MEDICAL TECHNOLOGY&lt;/small&gt;&lt;/span&gt;&lt;/a&gt;&lt; av class="navlinks"&gt;&lt;a href="#solutions"&gt;حلولنا&lt;/a&gt;&lt;a href="#about"&gt;من نحن&lt;/a&gt;&lt;a href="#contact"&gt;تواصل معنا&lt;/a&gt;&lt;/nav&gt;&lt;a class="btn secondary" href="#contact"&gt;ابدأ التواصل&lt;/a&gt;&lt;/div&gt;&lt;/header&gt;
-&lt;main&gt;
-&lt;div class="wrap hero"&gt;&lt;div&gt;&lt;div class="eyebrow"&gt;&lt;span class="dot"&gt;&lt;/span&gt; تقنيات رقمية للرعاية الصحية&lt;/div&gt;&lt;h1&gt;نطوّر مستقبل&lt;br&gt;&lt;span&gt;المختبرات الطبية&lt;/span&gt;&lt;/h1&gt;&lt;p class="lead"&gt;ABDALA LAB علامة تقنية تعمل على تطوير حلول رقمية تساعد المختبرات الطبية على تنظيم سير العمل، وتحسين متابعة العمليات، ودعم جودة الخدمات.&lt;/p&gt;&lt;div class="actions"&gt;&lt;a class="btn primary" href="#solutions"&gt;اكتشف الحلول&lt;/a&gt;&lt;a class="btn secondary" href="#about"&gt;تعرّف علينا&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;div class="visual"&gt;&lt;div class="labtop"&gt;&lt;b&gt;ABDALA / LAB SYSTEMS&lt;/b&gt;&lt;span class="status"&gt;● SYSTEM CONCEPT&lt;/span&gt;&lt;/div&gt;&lt;div class="chart"&gt;&lt;i class="bar" style="height:38%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:62%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:48%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:82%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:67%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:94%"&gt;&lt;/i&gt;&lt;i class="bar" style="height:73%"&gt;&lt;/i&gt;&lt;/div&gt;&lt;div class="metrics"&gt;&lt;div class="metric"&gt;&lt;b&gt;01&lt;/b&gt;&lt;span&gt;تنظيم العمليات&lt;/span&gt;&lt;/div&gt;&lt;div class="metric"&gt;&lt;b&gt;02&lt;/b&gt;&lt;span&gt;إدارة البيانات&lt;/span&gt;&lt;/div&gt;&lt;div class="metric"&gt;&lt;b&gt;03&lt;/b&gt;&lt;span&gt;جودة العمل&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
-&lt;section id="solutions"&gt;&lt;div class="wrap"&gt;&lt;div class="section-head"&gt;&lt;div class="eyebrow"&gt;حلولنا&lt;/div&gt;&lt;h2&gt;تقنية تخدم العمل الطبي&lt;/h2&gt;&lt;p&gt;نركز على بناء أدوات رقمية عملية قابلة للتطوير، مع مراعاة احتياجات المختبرات والكوادر الطبية.&lt;/p&gt;&lt;/div&gt;&lt;div class="cards"&gt;&lt;article class="card"&gt;&lt;div class="icon"&gt;⌘&lt;/div&gt;&lt;h3&gt;إدارة سير العمل&lt;/h3&gt;&lt;p&gt;تصميم مسارات رقمية لتنظيم الطلبات والمهام ومتابعة مراحل العمل داخل المختبر.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;div class="icon"&gt;▦&lt;/div&gt;&lt;h3&gt;تنظيم البيانات&lt;/h3&gt;&lt;p&gt;حلول تساعد على ترتيب المعلومات وتسهيل الوصول إليها وفق الصلاحيات المناسبة.&lt;/p&gt;&lt;/article&gt;&lt;article class="card"&gt;&lt;div class="icon"&gt;✧&lt;/div&gt;&lt;h3&gt;تطوير ذكي&lt;/h3&gt;&lt;p&gt;استكشاف استخدام الأتمتة والتحليلات لدعم الكفاءة وتحسين تجربة المستخدم.&lt;/p&gt;&lt;/article&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
-&lt;section id="about"&gt;&lt;div class="wrap about"&gt;&lt;div class="aboutbox"&gt;&lt;strong&gt;ABDALA&lt;/strong&gt;&lt;span&gt;LAB · HEALTH TECHNOLOGY&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;div class="eyebrow"&gt;من نحن&lt;/div&gt;&lt;h2&gt;نبني حلولاُ من واقع احتياجات المختبر&lt;/h2&gt;&lt;p&gt;نؤمن أن التحول الرقمي الناجح يبدأ بفهم تفاصيل العمل اليومي. لذلك تتجه ABDALA LAB إلى تطوير حلول واضحة وسهلة الاستخدام، تساعد المؤسسات الصحية على تنظيم أعمالها وتطوير خدماتها.&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;/section&gt;
-&lt;section id="contact"&gt;&lt;div class="wrap contact"&gt;&lt;div&gt;&lt;h2&gt;لنتحدث عن احتياجات مختبرك&lt;/h2&gt;&lt;p&gt;تواصل معنا لمناقشة الأفكار والحلول الرقمية للمختبرات الطبية.&lt;/p&gt;&lt;/div&gt;&lt;a class="btn primary" href="mailto:abowid70@gmail.com"&gt;راسلنا عبر البريد&lt;/a&gt;&lt;/div&gt;&lt;/section&gt;
-&lt;/main&gt;&lt;footer&gt;&lt;div class="wrap foot"&gt;&lt;span&gt;© 2026 ABDALA LAB. جميع الحقوق محفوظة.&lt;/span&gt;&lt;span&gt;Medical Laboratory Technology&lt;/span&gt;&lt;/div&gt;&lt;/footer&gt;
-&lt;/body&gt;&lt;/html&gt;
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071827">
+<meta name="description" content="ABDALA LAB — حلول رقمية وتقنيات ذكية للمختبرات الطبية.">
+
+<title>ABDALA LAB | حلول المختبرات الطبية</title>
+
+<style>
+:root {
+  --bg: #071827;
+  --panel: #0d2435;
+  --cyan: #39d5e6;
+  --mint: #9bf0df;
+  --text: #f4fbff;
+  --muted: #a8bdc9;
+  --line: rgba(178,220,232,.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 80% 0%, rgba(37,175,194,.16), transparent 34%),
+    var(--bg);
+  color: var(--text);
+  font-family: Tahoma, Arial, sans-serif;
+  line-height: 1.8;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wrap {
+  width: min(1120px, calc(100% - 40px));
+  margin: auto;
+}
+
+/* HEADER */
+
+header {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  direction: ltr;
+}
+
+.mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--cyan), #7b8cff);
+  color: #061725;
+  font-size: 19px;
+}
+
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: .18em;
+}
+
+.navlinks {
+  display: flex;
+  gap: 24px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.navlinks a:hover {
+  color: var(--mint);
+}
+
+/* HERO */
+
+.hero {
+  padding: 82px 0 68px;
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--mint);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 13px;
+  background: rgba(57,213,230,.06);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 14px var(--cyan);
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.2;
+  margin: 22px 0 18px;
+  letter-spacing: -.04em;
+}
+
+h1 span {
+  color: var(--cyan);
+}
+
+.lead {
+  font-size: 18px;
+  color: var(--muted);
+  max-width: 620px;
+  margin: 0 0 28px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  padding: 11px 21px;
+  border-radius: 12px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.primary {
+  background: linear-gradient(135deg, var(--cyan), var(--mint));
+  color: #06202b;
+  border: 0;
+}
+
+.secondary {
+  background: rgba(255,255,255,.03);
+}
+
+/* DASHBOARD VISUAL */
+
+.visual {
+  min-height: 330px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background:
+    linear-gradient(145deg, rgba(57,213,230,.12), rgba(123,140,255,.05)),
+    var(--panel);
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 90px rgba(0,0,0,.22);
+}
+
+.labtop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--muted);
+  font-size: 12px;
+  direction: ltr;
+}
+
+.status {
+  color: var(--mint);
+  background: rgba(155,240,223,.09);
+  padding: 4px 10px;
+  border-radius: 99px;
+}
+
+.chart {
+  height: 140px;
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  margin: 35px 0 22px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(2,14,24,.35);
+  border: 1px solid var(--line);
+}
+
+.bar {
+  flex: 1;
+  border-radius: 7px 7px 2px 2px;
+  background: linear-gradient(180deg, var(--cyan), rgba(57,213,230,.16));
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+}
+
+.metric {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(255,255,255,.025);
+}
+
+.metric b {
+  display: block;
+  font-size: 19px;
+  direction: ltr;
+}
+
+.metric span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* SECTIONS */
+
+section {
+  padding: 58px 0;
+}
+
+.section-head {
+  max-width: 650px;
+  margin-bottom: 27px;
+}
+
+.section-head h2 {
+  font-size: clamp(27px, 4vw, 40px);
+  margin: 8px 0;
+}
+
+.section-head p,
+.card p,
+.about p,
+.contact p {
+  color: var(--muted);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.012));
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 23px;
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--cyan);
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: rgba(57,213,230,.1);
+  color: var(--cyan);
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.card h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.aboutbox {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 22px;
+  padding: 28px;
+}
+
+.aboutbox strong {
+  font-size: 34px;
+  color: var(--cyan);
+  direction: ltr;
+  display: block;
+}
+
+/* CONTACT */
+
+.contact {
+  background: linear-gradient(120deg, rgba(57,213,230,.1), rgba(123,140,255,.07));
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact h2 {
+  margin: 0 0 6px;
+}
+
+.contact p {
+  margin: 0;
+}
+
+/* FOOTER */
+
+footer {
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  .hero,
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 55px 0 42px;
+    gap: 28px;
+  }
+
+  .visual {
+    min-height: 300px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .navlinks {
+    display: none;
+  }
+
+  .contact {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+
+    <a class="brand" href="#">
+      <span class="mark">A</span>
+      <span>
+        ABDALA LAB
+        <small>MEDICAL TECHNOLOGY</small>
+      </span>
+    </a>
+
+    <nav class="navlinks">
+      <a href="#solutions">حلولنا</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <a class="btn secondary" href="#contact">
+      ابدأ التواصل
+    </a>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<div class="wrap hero">
+
+  <div>
+
+    <div class="eyebrow">
+      <span class="dot"></span>
+      تقنيات رقمية للرعاية الصحية
+    </div>
+
+    <h1>
+      نطوّر مستقبل
+      <br>
+      <span>المختبرات الطبية</span>
+    </h1>
+
+    <p class="lead">
+      ABDALA LAB علامة تقنية تعمل على تطوير حلول رقمية تساعد المختبرات الطبية على تنظيم سير العمل، وتحسين متابعة العمليات، ودعم جودة الخدمات.
+    </p>
+
+    <div class="actions">
+      <a class="btn primary" href="#solutions">اكتشف الحلول</a>
+      <a class="btn secondary" href="#about">تعرّف علينا</a>
+    </div>
+
+  </div>
+
+  <div class="visual">
+
+    <div class="labtop">
+      <b>ABDALA / LAB SYSTEMS</b>
+      <span class="status">● SYSTEM CONCEPT</span>
+    </div>
+
+    <div class="chart">
+      <i class="bar" style="height:38%"></i>
+      <i class="bar" style="height:62%"></i>
+      <i class="bar" style="height:48%"></i>
+      <i class="bar" style="height:82%"></i>
+      <i class="bar" style="height:67%"></i>
+      <i class="bar" style="height:94%"></i>
+      <i class="bar" style="height:73%"></i>
+    </div>
+
+    <div class="metrics">
+
+      <div class="metric">
+        <b>01</b>
+        <span>تنظيم العمليات</span>
+      </div>
+
+      <div class="metric">
+        <b>02</b>
+        <span>إدارة البيانات</span>
+      </div>
+
+      <div class="metric">
+        <b>03</b>
+        <span>جودة العمل</span>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<!-- SOLUTIONS -->
+
+<section id="solutions">
+
+  <div class="wrap">
+
+    <div class="section-head">
+
+      <div class="eyebrow">حلولنا</div>
+
+      <h2>تقنية تخدم العمل الطبي</h2>
+
+      <p>
+        نركز على بناء أدوات رقمية عملية قابلة للتطوير، مع مراعاة احتياجات المختبرات والكوادر الطبية.
+      </p>
+
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <div class="icon">⌘</div>
+        <h3>إدارة سير العمل</h3>
+        <p>
+          تصميم مسارات رقمية لتنظيم الطلبات والمهام ومتابعة مراحل العمل داخل المختبر.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">▦</div>
+        <h3>تنظيم البيانات</h3>
+        <p>
+          حلول تساعد على ترتيب المعلومات وتسهيل الوصول إليها وفق الصلاحيات المناسبة.
+        </p>
+      </article>
+
+      <article class="card">
+        <div class="icon">✧</div>
+        <h3>تطوير ذكي</h3>
+        <p>
+          استكشاف استخدام الأتمتة والتحليلات لدعم الكفاءة وتحسين تجربة المستخدم.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <div class="wrap about">
+
+    <div class="aboutbox">
+      <strong>ABDALA</strong>
+      <span>LAB · HEALTH TECHNOLOGY</span>
+    </div>
+
+    <div>
+
+      <div class="eyebrow">من نحن</div>
+
+      <h2>نبني حلولاً من واقع احتياجات المختبر</h2>
+
+      <p>
+        نؤمن أن التحول الرقمي الناجح يبدأ بفهم تفاصيل العمل اليومي. لذلك تتجه ABDALA LAB إلى تطوير حلول واضحة وسهلة الاستخدام، تساعد المؤسسات الصحية على تنظيم أعمالها وتطوير خدماتها.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+  <div class="wrap contact">
+
+    <div>
+      <h2>لنتحدث عن احتياجات مختبرك</h2>
+      <p>
+        تواصل معنا لمناقشة الأفكار والحلول الرقمية للمختبرات الطبية.
+      </p>
+    </div>
+
+    <a class="btn primary" href="mailto:abowid70@gmail.com">
+      راسلنا عبر البريد
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="wrap foot">
+
+    <span>© 2026 ABDALA LAB. جميع الحقوق محفوظة.</span>
+
+    <span>Medical Laboratory Technology</span>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
